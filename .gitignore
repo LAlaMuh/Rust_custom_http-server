@@ -1,0 +1,14 @@
+# Rust build artifacts
+Cargo.lock
+debug
+target
+
+**/*.rs.bk
+*.swp
+*.swo
+
+.idea/
+.vscode/
+*.iml
+
+.DS_Store
